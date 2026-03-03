@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+    <div class="header-container">
+
+        <div class="logo">
+            A Vakinha
+        </div>
+
+        <nav class="nav" id="nav">
+            <a href="#cardapio">Cardápio</a>
+            <a href="#promocoes">Promoções</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#contato">Contato</a>
+            <button class="btn-header">Fazer Pedido</button>
+        </nav>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+            ☰
+        </div>
+
+    </div>
+</header>
+<section class="hero reveal">
+    <div class="hero-container">
+
+        <div class="hero-texto">
+            <span class="badge">Forno a Lenha</span>
+            <h1>Pizzaria a Vakinha</h1>
+            <p>
+                Sabor que conquista a cada fatia.
+                Massa artesanal, ingredientes frescos
+                e tradição em cada detalhe.
+            </p>
+
+            <div class="hero-botoes">
+                <button class="btn-principal" onclick="verCardapio()">Ver Cardápio</button>
+                <button class="btn-secundario">Fazer Pedido</button>
+            </div>
+        </div>
+
+        <div class="hero-imagem">
+            <img src="https://images.unsplash.com/photo-1601924582975-7e7b1d94e2d4" alt="Pizza">
+        </div>
+
+    </div>
+</section>
+<section class="sobre reveal">
+    <div class="sobre-container">
+
+        <div class="sobre-imagem">
+            <img src="https://images.unsplash.com/photo-1548365328-9f547fb0953c" alt="Forno a lenha">
+        </div>
+
+        <div class="sobre-texto">
+            <span class="sobre-badge">Sobre Nós</span>
+            <h2>Tradição, Qualidade e Sabor</h2>
+
+            <p class="sobre-descricao">
+                A Pizzaria Bella Massa nasceu da paixão por sabores autênticos e momentos
+                especiais em família. Desde o início, buscamos oferecer uma experiência única,
+                com ingredientes selecionados e muito carinho em cada detalhe.
+            </p>
+
+            <div class="diferenciais">
+
+                <div class="item">
+                    <i class="fa-solid fa-bread-slice"></i>
+                    <div>
+                        <h4>Massa Artesanal</h4>
+                        <p>Fermentação lenta que garante leveza e sabor incomparável.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <i class="fa-solid fa-fire"></i>
+                    <div>
+                        <h4>Forno a Lenha</h4>
+                        <p>Assadas no forno tradicional para um toque rústico e especial.</p>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <i class="fa-solid fa-leaf"></i>
+                    <div>
+                        <h4>Ingredientes Frescos</h4>
+                        <p>Selecionamos produtos de alta qualidade todos os dias.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="cardapio reveal" id="cardapio">
+
+    <div class="titulo-cardapio">
+        <h2>Nosso Cardápio</h2>
+        <p>Escolha sua pizza favorita</p>
+    </div>
+
+    <!-- Tradicionais -->
+    <div class="categoria">
+        <h3><i class="fa-solid fa-pizza-slice"></i> Tradicionais</h3>
+    </div>
+
+    <div class="grid-cardapio">
+
+        <div class="pizza-card">
+            <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3" alt="Pizza Calabresa">
+            <div class="pizza-info">
+                <h4>Calabresa</h4>
+                <p class="preco">R$ 39,90</p>
+                <button>Pedir Agora</button>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://images.unsplash.com/photo-1594007654729-407eedc4fe2f" alt="Pizza Mussarela">
+            <div class="pizza-info">
+                <h4>Mussarela</h4>
+                <p class="preco">R$ 37,90</p>
+                <button>Pedir Agora</button>
+            </div>
+        </div>
+
+        <div class="pizza-card">
+            <img src="https://images.unsplash.com/photo-1542281286-9e0a16bb7366" alt="Pizza Portuguesa">
+            <div class="pizza-info">
+                <h4>Portuguesa</h4>
+                <p class="preco">R$ 42,90</p>
+                <button>Pedir Agora</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Especiais -->
+    <div class="categoria reveal">
+        <h3><i class="fa-solid fa-star"></i> Especiais</h3>
+    </div>
+
+    <div class="grid-cardapio">
+
+        <div class="pizza-card reveal">
+            <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c">
+            <div class="pizza-info">
+                <h4>Camarão Especial</h4>
+                <p class="preco">R$ 59,90</p>
+                <button>Pedir Agora</button>
+            </div>
+        </div>
+
+        <div class="pizza-card reveal">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+            <div class="pizza-info">
+                <h4>4 Queijos Premium</h4>
+                <p class="preco">R$ 54,90</p>
+                <button>Pedir Agora</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Doces -->
+    <div class="categoria reveal">
+        <h3><i class="fa-solid fa-ice-cream"></i> Doces</h3>
+    </div>
+
+    <div class="grid-cardapio">
+
+        <div class="pizza-card reveal">
+            <img src="https://images.unsplash.com/photo-1605475128023-ec0e3f8a90c1">
+            <div class="pizza-info">
+                <h4>Chocolate com Morango</h4>
+                <p class="preco">R$ 45,90</p>
+                <button>Pedir Agora</button>
+            </div>
+        </div>
+
+        <div class="pizza-card reveal">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d6c4">
+            <div class="pizza-info">
+                <h4>Doce de Leite</h4>
+                <p class="preco">R$ 43,90</p>
+                <button>Pedir Agora</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<section class="depoimentos reveal" id="depoimentos">
+
+    <div class="depoimentos-header">
+        <h2>O que nossos clientes dizem</h2>
+        <p>A satisfação dos nossos clientes é o nosso maior orgulho.</p>
+    </div>
+
+    <div class="slider">
+
+        <div class="slide active">
+            <div class="card-depoimento">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Cliente">
+                
+                <div class="estrelas">
+                    ★★★★★
+                </div>
+
+                <p>"A melhor pizza da cidade! Massa perfeita e sabor incrível."</p>
+                <h4>Carlos Silva</h4>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="card-depoimento">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Cliente">
+                
+                <div class="estrelas">
+                    ★★★★★
+                </div>
+
+                <p>"O forno a lenha faz toda diferença. Atendimento excelente!"</p>
+                <h4>Mariana Souza</h4>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="card-depoimento">
+                <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Cliente">
+                
+                <div class="estrelas">
+                    ★★★★★
+                </div>
+
+                <p>"Ambiente aconchegante e pizzas maravilhosas."</p>
+                <h4>João Pedro</h4>
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="card-depoimento">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Cliente">
+                
+                <div class="estrelas">
+                    ★★★★★
+                </div>
+
+                <p>"A pizza doce de chocolate é simplesmente perfeita!"</p>
+                <h4>Fernanda Lima</h4>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="dots"></div>
+
+</section>
+<section class="contato reveal" id="contato">
+    <h2>Fale Conosco</h2>
+
+    <div class="contato-container">
+
+        <!-- WhatsApp -->
+        <div class="contato-card">
+            <i class="fa-brands fa-whatsapp icone whatsapp"></i>
+            <h3>WhatsApp</h3>
+            <p>Fale conosco e faça seu pedido agora mesmo.</p>
+            <a href="https://wa.me/5599999999999" target="_blank" class="btn-contato whatsapp-btn">
+                Chamar no WhatsApp
+            </a>
+        </div>
+
+        <!-- Localização -->
+        <div class="contato-card">
+            <i class="fa-solid fa-location-dot icone mapa"></i>
+            <h3>Localização</h3>
+            <p>Rua Exemplo, 123<br>Centro - Sua Cidade</p>
+            <a href="https://maps.google.com" target="_blank" class="btn-contato mapa-btn">
+                Ver no Mapa
+            </a>
+        </div>
+
+        <!-- Horário -->
+        <div class="contato-card">
+            <i class="fa-solid fa-clock icone horario"></i>
+            <h3>Horário de Funcionamento</h3>
+            <p>
+                Segunda a Quinta: 18h às 23h<br>
+                Sexta a Domingo: 18h às 00h
+            </p>
+        </div>
+
+    </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
